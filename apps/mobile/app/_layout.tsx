@@ -7,8 +7,23 @@ import { useEffect } from "react";
 
 function NavigationRoot() {
   const { colors, isDark } = useAppTheme();
-  useEffect(() => { void syncReminders().catch(() => undefined); }, []);
-  return <><StatusBar style={isDark ? "light" : "dark"} /><Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.background } }} /></>;
+
+  useEffect(() => {
+    // Reminder reconciliation runs once at startup and after restored schedules change.
+    void syncReminders().catch(() => undefined);
+  }, []);
+
+  return (
+    <>
+      <StatusBar style={isDark ? "light" : "dark"} />
+      <Stack
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: colors.background },
+        }}
+      />
+    </>
+  );
 }
 
 export default function RootLayout() {

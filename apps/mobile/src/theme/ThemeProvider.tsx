@@ -5,6 +5,7 @@ import { getStorageValue, setStorageValue } from "../database/repositories/stora
 
 export type AppColors = { [Key in keyof typeof colors.light]: string };
 export type ThemeMode = "system" | "light" | "dark";
+
 const ThemeContext = createContext<{ colors: AppColors; mode: ThemeMode; preferenceError: string | null; setMode: (mode: ThemeMode) => Promise<void> }>({ colors: colors.light, mode: "system", preferenceError: null, setMode: async () => undefined });
 
 export function ThemeProvider({ children }: PropsWithChildren) {

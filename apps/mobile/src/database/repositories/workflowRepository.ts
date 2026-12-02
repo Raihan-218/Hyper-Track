@@ -38,6 +38,8 @@ export const workflowRepository = {
       }
     });
   },
+
+  // Habit data and check-ins are read and written separately to keep streak queries idempotent.
   async listHabits(): Promise<HabitRecord[]> {
     return (await getDatabase()).getAllAsync<HabitRecord>("SELECT * FROM habits WHERE archived=0 ORDER BY createdAt");
   },
@@ -69,6 +71,8 @@ export const workflowRepository = {
       }
     });
   },
+
+  // Project and goal updates preserve their SQLite relationship cleanup rules.
   async createProject(name: string, description = ""): Promise<void> {
     const stamp=now(); await (await getDatabase()).runAsync("INSERT INTO projects (id,name,description,color,status,createdAt,updatedAt) VALUES (?,?,?,'#FFA500','active',?,?)", newId(), name.trim(), description.trim(), stamp, stamp);
   },
