@@ -1,0 +1,1378 @@
+{
+  "format": "hyper-track-backup",
+  "version": 1,
+  "exportedAt": "2026-12-02T18:00:00+05:30",
+  "data": {
+    "profile": [
+      {
+        "id": 1,
+        "name": "Sample Tester",
+        "xp": 430,
+        "level": 2,
+        "createdAt": "2026-11-03T07:00:00+05:30"
+      }
+    ],
+    "projects": [
+      {
+        "id": "project-mobile",
+        "name": "Mobile App Improvements",
+        "description": "Synthetic test project for sample tasks.",
+        "color": "#F59E0B",
+        "status": "active",
+        "createdAt": "2026-11-03T09:00:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "project-personal",
+        "name": "Personal Routines",
+        "description": "Synthetic test project for habit-related tasks.",
+        "color": "#14B8A6",
+        "status": "active",
+        "createdAt": "2026-11-03T09:00:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-sample-01",
+        "title": "Review React Native navigation",
+        "notes": "",
+        "priority": "medium",
+        "status": "done",
+        "dueDate": "2026-11-03",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-03T11:07:00+05:30",
+        "createdAt": "2026-10-31T08:11:00+05:30",
+        "updatedAt": "2026-11-03T11:07:00+05:30"
+      },
+      {
+        "id": "task-sample-02",
+        "title": "Plan sprint backlog",
+        "notes": "",
+        "priority": "high",
+        "status": "done",
+        "dueDate": "2026-11-05",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-05T12:14:00+05:30",
+        "createdAt": "2026-11-02T08:22:00+05:30",
+        "updatedAt": "2026-11-05T12:14:00+05:30"
+      },
+      {
+        "id": "task-sample-03",
+        "title": "Finish offline database schema",
+        "notes": "",
+        "priority": "urgent",
+        "status": "done",
+        "dueDate": "2026-11-07",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-07T13:21:00+05:30",
+        "createdAt": "2026-11-04T08:33:00+05:30",
+        "updatedAt": "2026-11-07T13:21:00+05:30"
+      },
+      {
+        "id": "task-sample-04",
+        "title": "Implement habit streak calculation",
+        "notes": "",
+        "priority": "medium",
+        "status": "done",
+        "dueDate": "2026-11-08",
+        "reminderAt": null,
+        "projectId": "project-personal",
+        "completedAt": "2026-11-08T14:28:00+05:30",
+        "createdAt": "2026-11-05T08:44:00+05:30",
+        "updatedAt": "2026-11-08T14:28:00+05:30"
+      },
+      {
+        "id": "task-sample-05",
+        "title": "Review design tokens",
+        "notes": "",
+        "priority": "low",
+        "status": "done",
+        "dueDate": "2026-11-11",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-11T15:35:00+05:30",
+        "createdAt": "2026-11-08T08:55:00+05:30",
+        "updatedAt": "2026-11-11T15:35:00+05:30"
+      },
+      {
+        "id": "task-sample-06",
+        "title": "Complete weekly planning",
+        "notes": "",
+        "priority": "high",
+        "status": "done",
+        "dueDate": "2026-11-13",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-13T16:42:00+05:30",
+        "createdAt": "2026-11-10T08:06:00+05:30",
+        "updatedAt": "2026-11-13T16:42:00+05:30"
+      },
+      {
+        "id": "task-sample-07",
+        "title": "Write onboarding notes",
+        "notes": "",
+        "priority": "medium",
+        "status": "done",
+        "dueDate": "2026-11-15",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-15T17:49:00+05:30",
+        "createdAt": "2026-11-12T08:17:00+05:30",
+        "updatedAt": "2026-11-15T17:49:00+05:30"
+      },
+      {
+        "id": "task-sample-08",
+        "title": "Export test backup",
+        "notes": "",
+        "priority": "low",
+        "status": "done",
+        "dueDate": "2026-11-18",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": "2026-11-18T10:56:00+05:30",
+        "createdAt": "2026-11-15T08:28:00+05:30",
+        "updatedAt": "2026-11-18T10:56:00+05:30"
+      },
+      {
+        "id": "task-sample-09",
+        "title": "Refactor task filters",
+        "notes": "",
+        "priority": "high",
+        "status": "done",
+        "dueDate": "2026-11-21",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-21T11:03:00+05:30",
+        "createdAt": "2026-11-18T08:39:00+05:30",
+        "updatedAt": "2026-11-21T11:03:00+05:30"
+      },
+      {
+        "id": "task-sample-10",
+        "title": "Test recurring reminder rules",
+        "notes": "",
+        "priority": "urgent",
+        "status": "done",
+        "dueDate": "2026-11-24",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": "2026-11-24T12:10:00+05:30",
+        "createdAt": "2026-11-21T08:50:00+05:30",
+        "updatedAt": "2026-11-24T12:10:00+05:30"
+      },
+      {
+        "id": "task-sample-11",
+        "title": "Read 20 pages",
+        "notes": "",
+        "priority": "medium",
+        "status": "done",
+        "dueDate": "2026-11-27",
+        "reminderAt": null,
+        "projectId": "project-personal",
+        "completedAt": "2026-11-27T13:17:00+05:30",
+        "createdAt": "2026-11-24T08:01:00+05:30",
+        "updatedAt": "2026-11-27T13:17:00+05:30"
+      },
+      {
+        "id": "task-sample-12",
+        "title": "Review month progress",
+        "notes": "",
+        "priority": "medium",
+        "status": "done",
+        "dueDate": "2026-12-01",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": "2026-12-01T14:24:00+05:30",
+        "createdAt": "2026-11-28T08:12:00+05:30",
+        "updatedAt": "2026-12-01T14:24:00+05:30"
+      },
+      {
+        "id": "task-sample-13",
+        "title": "Submit expense report",
+        "notes": "",
+        "priority": "high",
+        "status": "open",
+        "dueDate": "2026-11-28",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-24T08:23:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-14",
+        "title": "Draft release notes",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": "2026-11-29",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-11-25T08:34:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-15",
+        "title": "Organize inbox",
+        "notes": "",
+        "priority": "low",
+        "status": "open",
+        "dueDate": "2026-11-30",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-26T08:45:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-16",
+        "title": "Plan next sprint",
+        "notes": "",
+        "priority": "urgent",
+        "status": "open",
+        "dueDate": "2026-12-01",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-11-27T08:56:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-17",
+        "title": "Check habit dashboard",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": "2026-12-02",
+        "reminderAt": null,
+        "projectId": "project-personal",
+        "completedAt": null,
+        "createdAt": "2026-11-28T08:07:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-18",
+        "title": "Prepare weekly review",
+        "notes": "",
+        "priority": "high",
+        "status": "open",
+        "dueDate": "2026-12-02",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-28T08:18:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-19",
+        "title": "Sort saved references",
+        "notes": "",
+        "priority": "low",
+        "status": "open",
+        "dueDate": "2026-12-02",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-28T08:29:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-20",
+        "title": "Call supplier",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": "2026-12-03",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-29T08:40:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-21",
+        "title": "Test backup restore",
+        "notes": "",
+        "priority": "urgent",
+        "status": "open",
+        "dueDate": "2026-12-05",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-12-01T08:51:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-22",
+        "title": "Draft feature notes",
+        "notes": "",
+        "priority": "high",
+        "status": "open",
+        "dueDate": "2026-12-07",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-12-03T08:02:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-23",
+        "title": "Review UI on device",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": "2026-12-10",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-12-06T08:13:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-24",
+        "title": "Clean project backlog",
+        "notes": "",
+        "priority": "low",
+        "status": "open",
+        "dueDate": "2026-12-13",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-12-09T08:24:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-25",
+        "title": "Plan January goals",
+        "notes": "",
+        "priority": "high",
+        "status": "open",
+        "dueDate": "2026-12-15",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-11T08:35:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-26",
+        "title": "Brainstorm shortcut ideas",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": null,
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-29T08:46:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-27",
+        "title": "Sort desk and notes",
+        "notes": "",
+        "priority": "low",
+        "status": "open",
+        "dueDate": null,
+        "reminderAt": null,
+        "projectId": "project-personal",
+        "completedAt": null,
+        "createdAt": "2026-11-29T08:57:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-28",
+        "title": "Update reading list",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": "2026-12-06",
+        "reminderAt": null,
+        "projectId": "project-personal",
+        "completedAt": null,
+        "createdAt": "2026-12-02T08:08:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-29",
+        "title": "Prepare demo checklist",
+        "notes": "",
+        "priority": "high",
+        "status": "open",
+        "dueDate": "2026-12-11",
+        "reminderAt": null,
+        "projectId": "project-mobile",
+        "completedAt": null,
+        "createdAt": "2026-12-07T08:19:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "task-sample-30",
+        "title": "Back up project data",
+        "notes": "",
+        "priority": "medium",
+        "status": "open",
+        "dueDate": "2026-12-04",
+        "reminderAt": null,
+        "projectId": null,
+        "completedAt": null,
+        "createdAt": "2026-11-30T08:30:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      }
+    ],
+    "habits": [
+      {
+        "id": "habit-read",
+        "name": "Read 20 minutes",
+        "description": "Read a book or an article.",
+        "color": "#F59E0B",
+        "icon": "📚",
+        "daysOfWeek": "[0,1,2,3,4,5,6]",
+        "reminderTime": null,
+        "archived": 0,
+        "createdAt": "2026-11-03T07:00:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "habit-walk",
+        "name": "Take a morning walk",
+        "description": "Get outside and move.",
+        "color": "#14B8A6",
+        "icon": "🚶",
+        "daysOfWeek": "[1,2,3,4,5]",
+        "reminderTime": null,
+        "archived": 0,
+        "createdAt": "2026-11-03T07:00:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      },
+      {
+        "id": "habit-journal",
+        "name": "Write a short journal",
+        "description": "Note one highlight from the day.",
+        "color": "#818CF8",
+        "icon": "📝",
+        "daysOfWeek": "[1,3,5]",
+        "reminderTime": null,
+        "archived": 0,
+        "createdAt": "2026-11-03T07:00:00+05:30",
+        "updatedAt": "2026-12-02T18:00:00+05:30"
+      }
+    ],
+    "habit_logs": [
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-03",
+        "createdAt": "2026-11-03T20:00:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-04",
+        "createdAt": "2026-11-04T20:13:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-05",
+        "createdAt": "2026-11-05T20:26:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-06",
+        "createdAt": "2026-11-06T20:39:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-08",
+        "createdAt": "2026-11-08T20:05:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-09",
+        "createdAt": "2026-11-09T20:18:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-10",
+        "createdAt": "2026-11-10T20:31:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T20:44:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-12",
+        "createdAt": "2026-11-12T20:57:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T20:10:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-15",
+        "createdAt": "2026-11-15T20:36:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-16",
+        "createdAt": "2026-11-16T20:49:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-17",
+        "createdAt": "2026-11-17T20:02:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-18",
+        "createdAt": "2026-11-18T20:15:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-19",
+        "createdAt": "2026-11-19T20:28:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-20",
+        "createdAt": "2026-11-20T20:41:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-22",
+        "createdAt": "2026-11-22T20:07:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-23",
+        "createdAt": "2026-11-23T20:20:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-24",
+        "createdAt": "2026-11-24T20:33:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-25",
+        "createdAt": "2026-11-25T20:46:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-26",
+        "createdAt": "2026-11-26T20:59:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T20:12:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-29",
+        "createdAt": "2026-11-29T20:38:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-11-30",
+        "createdAt": "2026-11-30T20:51:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-12-01",
+        "createdAt": "2026-12-01T20:04:00+05:30"
+      },
+      {
+        "habitId": "habit-read",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T20:17:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-03",
+        "createdAt": "2026-11-03T20:00:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-04",
+        "createdAt": "2026-11-04T20:13:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-05",
+        "createdAt": "2026-11-05T20:26:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-06",
+        "createdAt": "2026-11-06T20:39:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-09",
+        "createdAt": "2026-11-09T20:18:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-10",
+        "createdAt": "2026-11-10T20:31:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T20:44:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T20:10:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-16",
+        "createdAt": "2026-11-16T20:49:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-17",
+        "createdAt": "2026-11-17T20:02:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-18",
+        "createdAt": "2026-11-18T20:15:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-19",
+        "createdAt": "2026-11-19T20:28:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-20",
+        "createdAt": "2026-11-20T20:41:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-23",
+        "createdAt": "2026-11-23T20:20:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-24",
+        "createdAt": "2026-11-24T20:33:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-25",
+        "createdAt": "2026-11-25T20:46:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T20:12:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-11-30",
+        "createdAt": "2026-11-30T20:51:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-12-01",
+        "createdAt": "2026-12-01T20:04:00+05:30"
+      },
+      {
+        "habitId": "habit-walk",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T20:17:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-04",
+        "createdAt": "2026-11-04T20:13:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-06",
+        "createdAt": "2026-11-06T20:39:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-09",
+        "createdAt": "2026-11-09T20:18:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T20:44:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T20:10:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-16",
+        "createdAt": "2026-11-16T20:49:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-20",
+        "createdAt": "2026-11-20T20:41:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-23",
+        "createdAt": "2026-11-23T20:20:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T20:12:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-11-30",
+        "createdAt": "2026-11-30T20:51:00+05:30"
+      },
+      {
+        "habitId": "habit-journal",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T20:17:00+05:30"
+      }
+    ],
+    "goals": [],
+    "milestones": [],
+    "xp_events": [
+      {
+        "id": "xp-task-1",
+        "type": "task_completed",
+        "refId": "task-sample-01",
+        "amount": 10,
+        "label": "Review React Native navigation",
+        "date": "2026-11-03",
+        "createdAt": "2026-11-03T11:07:00+05:30"
+      },
+      {
+        "id": "xp-task-2",
+        "type": "task_completed",
+        "refId": "task-sample-02",
+        "amount": 15,
+        "label": "Plan sprint backlog",
+        "date": "2026-11-05",
+        "createdAt": "2026-11-05T12:14:00+05:30"
+      },
+      {
+        "id": "xp-task-3",
+        "type": "task_completed",
+        "refId": "task-sample-03",
+        "amount": 15,
+        "label": "Finish offline database schema",
+        "date": "2026-11-07",
+        "createdAt": "2026-11-07T13:21:00+05:30"
+      },
+      {
+        "id": "xp-task-4",
+        "type": "task_completed",
+        "refId": "task-sample-04",
+        "amount": 10,
+        "label": "Implement habit streak calculation",
+        "date": "2026-11-08",
+        "createdAt": "2026-11-08T14:28:00+05:30"
+      },
+      {
+        "id": "xp-task-5",
+        "type": "task_completed",
+        "refId": "task-sample-05",
+        "amount": 10,
+        "label": "Review design tokens",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T15:35:00+05:30"
+      },
+      {
+        "id": "xp-task-6",
+        "type": "task_completed",
+        "refId": "task-sample-06",
+        "amount": 15,
+        "label": "Complete weekly planning",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T16:42:00+05:30"
+      },
+      {
+        "id": "xp-task-7",
+        "type": "task_completed",
+        "refId": "task-sample-07",
+        "amount": 10,
+        "label": "Write onboarding notes",
+        "date": "2026-11-15",
+        "createdAt": "2026-11-15T17:49:00+05:30"
+      },
+      {
+        "id": "xp-task-8",
+        "type": "task_completed",
+        "refId": "task-sample-08",
+        "amount": 10,
+        "label": "Export test backup",
+        "date": "2026-11-18",
+        "createdAt": "2026-11-18T10:56:00+05:30"
+      },
+      {
+        "id": "xp-task-9",
+        "type": "task_completed",
+        "refId": "task-sample-09",
+        "amount": 15,
+        "label": "Refactor task filters",
+        "date": "2026-11-21",
+        "createdAt": "2026-11-21T11:03:00+05:30"
+      },
+      {
+        "id": "xp-task-10",
+        "type": "task_completed",
+        "refId": "task-sample-10",
+        "amount": 15,
+        "label": "Test recurring reminder rules",
+        "date": "2026-11-24",
+        "createdAt": "2026-11-24T12:10:00+05:30"
+      },
+      {
+        "id": "xp-task-11",
+        "type": "task_completed",
+        "refId": "task-sample-11",
+        "amount": 10,
+        "label": "Read 20 pages",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T13:17:00+05:30"
+      },
+      {
+        "id": "xp-task-12",
+        "type": "task_completed",
+        "refId": "task-sample-12",
+        "amount": 10,
+        "label": "Review month progress",
+        "date": "2026-12-01",
+        "createdAt": "2026-12-01T14:24:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-03",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-03",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-03",
+        "createdAt": "2026-11-03T20:00:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-04",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-04",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-04",
+        "createdAt": "2026-11-04T20:13:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-05",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-05",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-05",
+        "createdAt": "2026-11-05T20:26:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-06",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-06",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-06",
+        "createdAt": "2026-11-06T20:39:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-08",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-08",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-08",
+        "createdAt": "2026-11-08T20:05:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-09",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-09",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-09",
+        "createdAt": "2026-11-09T20:18:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-10",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-10",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-10",
+        "createdAt": "2026-11-10T20:31:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-11",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-11",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T20:44:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-12",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-12",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-12",
+        "createdAt": "2026-11-12T20:57:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-13",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-13",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T20:10:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-15",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-15",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-15",
+        "createdAt": "2026-11-15T20:36:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-16",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-16",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-16",
+        "createdAt": "2026-11-16T20:49:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-17",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-17",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-17",
+        "createdAt": "2026-11-17T20:02:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-18",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-18",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-18",
+        "createdAt": "2026-11-18T20:15:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-19",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-19",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-19",
+        "createdAt": "2026-11-19T20:28:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-20",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-20",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-20",
+        "createdAt": "2026-11-20T20:41:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-22",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-22",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-22",
+        "createdAt": "2026-11-22T20:07:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-23",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-23",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-23",
+        "createdAt": "2026-11-23T20:20:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-24",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-24",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-24",
+        "createdAt": "2026-11-24T20:33:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-25",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-25",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-25",
+        "createdAt": "2026-11-25T20:46:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-26",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-26",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-26",
+        "createdAt": "2026-11-26T20:59:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-27",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-27",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T20:12:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-29",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-29",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-29",
+        "createdAt": "2026-11-29T20:38:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-11-30",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-11-30",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-11-30",
+        "createdAt": "2026-11-30T20:51:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-12-01",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-12-01",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-12-01",
+        "createdAt": "2026-12-01T20:04:00+05:30"
+      },
+      {
+        "id": "xp-habit-read-2026-12-02",
+        "type": "habit_check_in",
+        "refId": "habit-read:2026-12-02",
+        "amount": 5,
+        "label": "Read 20 minutes",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T20:17:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-03",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-03",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-03",
+        "createdAt": "2026-11-03T20:00:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-04",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-04",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-04",
+        "createdAt": "2026-11-04T20:13:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-05",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-05",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-05",
+        "createdAt": "2026-11-05T20:26:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-06",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-06",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-06",
+        "createdAt": "2026-11-06T20:39:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-09",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-09",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-09",
+        "createdAt": "2026-11-09T20:18:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-10",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-10",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-10",
+        "createdAt": "2026-11-10T20:31:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-11",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-11",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T20:44:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-13",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-13",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T20:10:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-16",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-16",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-16",
+        "createdAt": "2026-11-16T20:49:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-17",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-17",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-17",
+        "createdAt": "2026-11-17T20:02:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-18",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-18",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-18",
+        "createdAt": "2026-11-18T20:15:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-19",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-19",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-19",
+        "createdAt": "2026-11-19T20:28:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-20",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-20",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-20",
+        "createdAt": "2026-11-20T20:41:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-23",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-23",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-23",
+        "createdAt": "2026-11-23T20:20:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-24",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-24",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-24",
+        "createdAt": "2026-11-24T20:33:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-25",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-25",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-25",
+        "createdAt": "2026-11-25T20:46:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-27",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-27",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T20:12:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-11-30",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-11-30",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-11-30",
+        "createdAt": "2026-11-30T20:51:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-12-01",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-12-01",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-12-01",
+        "createdAt": "2026-12-01T20:04:00+05:30"
+      },
+      {
+        "id": "xp-habit-walk-2026-12-02",
+        "type": "habit_check_in",
+        "refId": "habit-walk:2026-12-02",
+        "amount": 5,
+        "label": "Take a morning walk",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T20:17:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-04",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-04",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-04",
+        "createdAt": "2026-11-04T20:13:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-06",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-06",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-06",
+        "createdAt": "2026-11-06T20:39:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-09",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-09",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-09",
+        "createdAt": "2026-11-09T20:18:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-11",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-11",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-11",
+        "createdAt": "2026-11-11T20:44:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-13",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-13",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-13",
+        "createdAt": "2026-11-13T20:10:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-16",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-16",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-16",
+        "createdAt": "2026-11-16T20:49:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-20",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-20",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-20",
+        "createdAt": "2026-11-20T20:41:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-23",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-23",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-23",
+        "createdAt": "2026-11-23T20:20:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-27",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-27",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-27",
+        "createdAt": "2026-11-27T20:12:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-11-30",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-11-30",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-11-30",
+        "createdAt": "2026-11-30T20:51:00+05:30"
+      },
+      {
+        "id": "xp-habit-journal-2026-12-02",
+        "type": "habit_check_in",
+        "refId": "habit-journal:2026-12-02",
+        "amount": 5,
+        "label": "Write a short journal",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T20:17:00+05:30"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Hyper Track",
+    "slug": "hyper-track",
+    "scheme": "hypertrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {
+      "package": "app.hypertrack.mobile",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "com.google.android.c2dm.permission.RECEIVE",
+        "com.google.android.finsky.permission.BIND_INSTALL_REFERRER_SERVICE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "app.hypertrack.mobile",
+      "supportsTablet": true
+    },
+    "platforms": ["ios", "android"],
+    "plugins": ["expo-router", "expo-status-bar", "expo-system-ui", ["expo-notifications", { "enableRemoteNotifications": false }]]
+  }
+}

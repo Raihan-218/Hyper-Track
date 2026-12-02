@@ -1,0 +1,18 @@
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+*.log
+*.keystore
+*.jks
+
+# Generated native projects are reproducible from app.json and config plugins.
+apps/mobile/android/
+apps/mobile/ios/
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
